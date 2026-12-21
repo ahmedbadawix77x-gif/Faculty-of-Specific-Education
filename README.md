@@ -169,4 +169,4 @@ base: '/Your-Repo-Name/'
 
 ## Credits
 
-Video editing and Discord coordination: **Ahmed Gamal**
+Video editing and coordination: **Ahmed Gamal**
